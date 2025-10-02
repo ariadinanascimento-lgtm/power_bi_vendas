@@ -5,18 +5,23 @@ Este desafio faz parte do **Bootcamp DIO de Análise de Dados** e teve como obje
 
 A proposta consistiu em:  
 - Replicar **duas páginas** já construídas junto com a instrutora.  
-- Desenvolver **sozinho(a) a terceira página**, contendo visuais específicos.  
+- Desenvolver **sozinho(a) a terceira página**, contendo visuais específicos.
 
-👉 Dataset utilizado: [Sample Data - GitHub](https://github.com/julianazanelatto/power_bi_analyst)  
+#
+## 📁 Arquivos
+
+* **Dataset usado:** [Amostra Financeira (Excel)](Arquivos/Financial%20Sample.xlsx)
+* **Arquivo do Dashboard:** [Dashboard Power BI (PBIX)](Arquivos/dashboard_datasetsample_pbi.pbix)
+
 
 ---
 
 ## 📝 Descrição do Projeto  
 Na terceira página do relatório foram construídos os seguintes visuais:  
 
-- 🌍 **Mapa 1**: Soma de **Sales** e **Unidades Vendidas** por país.  
+- 🗺️ **Mapa 1**: Soma de **Sales** e **Unidades Vendidas** por país.  
 - 🌍 **Mapa 2**: Soma de **Profit** por país.  
-- 🥧 **Gráfico de Pizza**: Lucro por **Segmento**.  
+- 📈 **Gráfico de Pizza**: Lucro por **Segmento**.  
 
 ### Ajustes Realizados  
 - Melhoria na **disposição dos visuais** para maior clareza.  
@@ -28,13 +33,13 @@ Na terceira página do relatório foram construídos os seguintes visuais:
 ## 🖼️ Dashboard Construído  
 
 ### Página 1  
-![Dashboard Página 1](imagens/dashboard_pg1.png)  
+![Visão 1](Arquivos/visao1.jpg)  
 
 ### Página 2  
-![Dashboard Página 2](imagens/dashboard_pg2.png)  
+![Visão 2](Arquivos/visao2.jpg)
 
 ### Página 3 (Criada individualmente)  
-![Dashboard Página 3](imagens/dashboard_pg3.png)  
+![Visão 3](Arquivos/visao3.jpg)
 
 ---
 
