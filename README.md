@@ -38,7 +38,7 @@ Na terceira página do relatório foram construídos os seguintes visuais:
 ### Página 2  
 ![Visão 2](Arquivos/visao2.jpg)
 
-### Página 3 (Criada individualmente)  
+### Página 3 
 ![Visão 3](Arquivos/visao3.jpg)
 
 ---
